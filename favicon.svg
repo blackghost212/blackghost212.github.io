@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="ZANS LAB">
+  <defs>
+    <linearGradient id="zg" gradientUnits="userSpaceOnUse" x1="0" y1="858" x2="0" y2="1322">
+      <stop offset="0" stop-color="#EBDDFF"/>
+      <stop offset="0.55" stop-color="#B58CF5"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10,18) scale(0.152) translate(-348,-858)" fill="url(#zg)">
+    <polygon points="437,858 940,858 712,1180 628,1180 788,948 495,938 366,1030"/>
+    <polygon points="588,1005 672,1003 437,1322 348,1322"/>
+    <polygon points="515,1322 590,1240 808,1238 850,1210 932,1150 850,1322"/>
+  </g>
+</svg>
